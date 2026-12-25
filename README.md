@@ -2,28 +2,32 @@
   <img src="assets/logo.svg" width="112" alt="">
 </p>
 
-<h1 align="center">MyGS Extensions</h1>
+<h1 align="center">MyGS Add-ons</h1>
 
-<p align="center"><b>The official extension list of MyGS.</b></p>
+<p align="center"><b>The official add-on list of MyGS.</b></p>
 
-Extensions add emulators and launchers to [MyGS](https://github.com/my-game-station). This list ships with the app, so
-there is nothing to add: its extensions are in the app's Store.
+Add-ons bring more to [MyGS](https://github.com/my-game-station). There are several kinds:
 
-<p align="center">
-  <img src="assets/phone-library.jpg" width="270" alt="The MyGS library on a phone">
-  <img src="assets/phone-game.jpg" width="270" alt="A game's page in MyGS on a phone">
-</p>
+| Kind | What it adds |
+| --- | --- |
+| Emulators | Games of another console, in the same library |
+| Launchers | Games of another store or launcher |
+| Extensions | Tools that work with your games, such as MangoHud |
+| Recomps | Older games rebuilt as programs for a PC |
+| Mods | Changes to a game you have |
 
-<p align="center"><sub>MyGS on a phone. The games in these pictures are invented parodies.</sub></p>
+## In the list
 
-| | Extension | What it adds |
-| --- | --- | --- |
-| <img src="https://raw.githubusercontent.com/my-game-station/kytyps5-gs/main/assets/ags/icon.png" width="40" alt=""> | [KytyPS5](https://github.com/my-game-station/kytyps5-gs) | PlayStation 5 games, with an emulator that is still in development |
+| | Add-on | Kind | |
+| --- | --- | --- | --- |
+| <img src="https://raw.githubusercontent.com/my-game-station/kytyps5-gs/main/assets/ags/icon.png" width="40" alt=""> | [KytyPS5](https://github.com/my-game-station/kytyps5-gs) | Emulator, PlayStation 5 | Available |
+| <img src="assets/astroport.svg" width="40" alt=""> | AstroPort | Emulator, PlayStation 5 | Coming with its next version |
 
-## How it works
+This list is part of MyGS: open the **Store** in the app to find its add-ons. Recomps have a list of their own,
+[RecompGS](https://github.com/my-game-station/recompgs).
 
-- `index.json` lists the extensions, and `index.json.sig` is its signature. The app refuses a list whose signature does
-  not match.
-- The app reads both files from `https://files.mygamestation.app/extensions/`.
-- This repository holds links and details only. Each extension is downloaded from its own repository and has its own
-  licence.
+## For developers
+
+`index.json` is the list and `index.json.sig` is its signature. MyGS reads both from
+`https://files.mygamestation.app/addons/` and refuses a list whose signature does not match. This repo holds links and details
+only: each add-on comes from its own repo and has its own licence.
