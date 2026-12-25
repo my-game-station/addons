@@ -20,7 +20,7 @@ Add-ons bring more to [MyGS](https://github.com/my-game-station). There are seve
 
 | | Add-on | Kind | |
 | --- | --- | --- | --- |
-| <img src="https://raw.githubusercontent.com/my-game-station/kytyps5-gs/main/assets/ags/icon.png" width="40" alt=""> | [KytyPS5](https://github.com/my-game-station/kytyps5-gs) | Emulator, PlayStation 5 | Available |
+| <img src="https://raw.githubusercontent.com/my-game-station/kytyps5-gs/main/assets/mygs/icon.png" width="40" alt=""> | [KytyPS5](https://github.com/my-game-station/kytyps5-gs) | Emulator, PlayStation 5 | Available |
 | <img src="assets/astroport.svg" width="40" alt=""> | AstroPort | Emulator, PlayStation 5 | Coming with its next version |
 
 This list is part of MyGS: open the **Store** in the app to find its add-ons. Recomps have a list of their own,
