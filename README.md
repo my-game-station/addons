@@ -24,6 +24,6 @@ there is nothing to add: its extensions are in the app's Store.
 
 - `index.json` lists the extensions, and `index.json.sig` is its signature. The app refuses a list whose signature does
   not match.
-- The app reads both files from `https://mygamestation.app/extensions/`.
+- The app reads both files from `https://files.mygamestation.app/extensions/`.
 - This repository holds links and details only. Each extension is downloaded from its own repository and has its own
   licence.
